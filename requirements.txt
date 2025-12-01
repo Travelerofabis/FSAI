@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+openai>=1.0.0
+mysql-connector-python
+PyYAML
+python-dotenv
+numpy
+pandas
+scikit-learn
